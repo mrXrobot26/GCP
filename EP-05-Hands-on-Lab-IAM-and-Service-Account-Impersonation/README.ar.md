@@ -808,7 +808,7 @@ rm -rf ~/iam-lab ~/gcloud-owner ~/gcloud-developer ~/gcloud-stranger
 
 ## الجاي
 
-الجزء الجاي (EP-06) عن Compute Engine، يعني الـ virtual machines بتاعة Google Cloud.
+الجزء الجاي هو [EP-06، عن Compute Engine وأنواع الـ VMs والـ VM Manager](../EP-06-Compute-Engine-VM-Types-and-VM-Manager/README.ar.md).
 
 ---
 
