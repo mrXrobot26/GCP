@@ -602,7 +602,7 @@ rm -rf ~/iam-lab ~/gcloud-owner ~/gcloud-developer ~/gcloud-stranger
 
 ## Next
 
-EP-06: Compute Engine, Google Cloud's virtual machines.
+[EP-06: Compute Engine, VM types and VM Manager](../EP-06-Compute-Engine-VM-Types-and-VM-Manager/README.md).
 
 ---
 
