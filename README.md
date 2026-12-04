@@ -10,3 +10,4 @@ Google Cloud explained step by step, for beginners. Each part is available in En
 | EP-04: Service Accounts, Keys and Impersonation (IAM, Part 2) | [Read](EP-04-Service-Accounts-Keys-and-Impersonation/README.md) | [اقرأ](EP-04-Service-Accounts-Keys-and-Impersonation/README.ar.md) |
 | EP-05: Hands-on Lab: IAM and Service Account Impersonation | [Read](EP-05-Hands-on-Lab-IAM-and-Service-Account-Impersonation/README.md) | [اقرأ](EP-05-Hands-on-Lab-IAM-and-Service-Account-Impersonation/README.ar.md) |
 | EP-06: Compute Engine, VM Types and VM Manager | [Read](EP-06-Compute-Engine-VM-Types-and-VM-Manager/README.md) | [اقرأ](EP-06-Compute-Engine-VM-Types-and-VM-Manager/README.ar.md) |
+| EP-07: Disks, OS Images and Instance Groups | [Read](EP-07-Compute-Engine-Disks-OS-Images-and-Instance-Groups/README.md) | [اقرأ](EP-07-Compute-Engine-Disks-OS-Images-and-Instance-Groups/README.ar.md) |

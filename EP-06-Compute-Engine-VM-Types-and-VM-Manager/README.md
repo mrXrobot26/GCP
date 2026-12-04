@@ -273,7 +273,7 @@ gcloud compute instances delete spot-demo --zone=europe-west3-a
 
 ## Next
 
-EP-07: Compute Engine disks, OS images and instance groups.
+[EP-07: Compute Engine disks, OS images and instance groups](../EP-07-Compute-Engine-Disks-OS-Images-and-Instance-Groups/README.md).
 
 ---
 
