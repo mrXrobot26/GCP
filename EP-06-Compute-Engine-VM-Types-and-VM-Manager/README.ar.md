@@ -314,7 +314,7 @@ gcloud compute instances delete spot-demo --zone=europe-west3-a
 
 ## الجاي
 
-الجزء الجاي (EP-07) عن الـ disks والـ OS images والـ instance groups في Compute Engine.
+الجزء الجاي هو [EP-07، عن الـ disks والـ OS images والـ instance groups في Compute Engine](../EP-07-Compute-Engine-Disks-OS-Images-and-Instance-Groups/README.ar.md).
 
 ---
 
