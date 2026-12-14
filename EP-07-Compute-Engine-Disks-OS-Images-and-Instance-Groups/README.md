@@ -391,7 +391,7 @@ gcloud compute instances delete web-1 --zone=europe-west3-a
 
 ## Next
 
-EP-08: Cloud Storage: buckets, objects, storage classes and lifecycle management.
+[EP-08: Cloud Storage buckets, storage classes and lifecycle management](../EP-08-Cloud-Storage-Buckets-Objects-Classes-and-Lifecycle-Management/README.md).
 
 ---
 

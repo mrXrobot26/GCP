@@ -459,7 +459,7 @@ gcloud compute instances delete web-1 --zone=europe-west3-a
 
 ## الجاي
 
-الجزء الجاي (EP-08) عن الـ Cloud Storage: الـ buckets والـ objects والـ storage classes والـ lifecycle management.
+الجزء الجاي هو [EP-08، عن الـ buckets والـ storage classes والـ lifecycle management في Cloud Storage](../EP-08-Cloud-Storage-Buckets-Objects-Classes-and-Lifecycle-Management/README.ar.md).
 
 ---
 
